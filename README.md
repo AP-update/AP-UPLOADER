@@ -52,8 +52,8 @@ tinggi.
 ### 1. Clone Project
 
 ``` bash
-git clone https://github.com/username/repo-anda.git
-cd repo-anda
+git clone https://github.com/AP-update/AP-UPLOADER
+cd AP-UPLOADER
 ```
 
 ### 2. Install Dependency
